@@ -1,7 +1,7 @@
 ---
 name: work-impact
 license: MIT
-description: Discover, record, and communicate professional impact. Use for impact logs, brag documents, performance reviews, promotion cases, feedback, recognition, résumés, and interview stories. Select a framework and adapt ASD-STE100 for workplace English.
+description: Discover, record, and communicate professional impact. Use for impact logs, brag documents, work summaries, performance reviews, promotion cases, feedback, recognition, résumés, interview stories, and leadership updates. Select a framework and adapt ASD-STE100 for workplace English.
 ---
 
 # Work impact
@@ -16,9 +16,12 @@ Identify the speaker, reader, and purpose. Follow the user's format, rubric, lan
 | Need | Guide |
 | --- | --- |
 | Capture a win, log work, or write a qualitative résumé bullet | [CAR](references/frameworks/car.md) |
+| Show a measurable achievement on a résumé with a defensible link to the work | [XYZ](references/frameworks/xyz.md) |
 | Request a change in behavior | [COIN](references/frameworks/coin.md) |
 | Recognize someone or describe an effect without a request | [SBI](references/frameworks/sbi.md) |
 | Show competency in an appraisal, promotion case, or interview | [STAR](references/frameworks/star.md) |
+| Tell a story about a lesson or changed practice | [STAR-L](references/frameworks/star-l.md) |
+| Brief leadership or ask for a decision | [BLUF](references/frameworks/bluf.md) |
 
 ## Write and check
 
