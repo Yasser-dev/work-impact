@@ -1,7 +1,7 @@
 ---
 name: work-impact
 license: MIT
-description: Discover, record, and communicate professional impact. Use for impact logs, brag documents, work summaries, performance reviews, promotion cases, feedback, recognition, résumés, interview stories, and leadership updates. Select a framework and adapt ASD-STE100 for workplace English.
+description: Discover, record, and communicate professional impact. Use for impact logs, brag documents, work summaries, performance reviews, promotion cases, feedback, recognition, résumés, interview stories, leadership updates, coaching, development goals, and retrospectives. Select a framework and adapt ASD-STE100 for workplace English.
 ---
 
 # Work impact
@@ -11,7 +11,7 @@ Identify the speaker, reader, and purpose. Follow the user's format, rubric, lan
 ## Find the facts
 
 - Read [evidence](references/evidence.md) to separate contributions, results, and expectations. For sparse notes or an interview to uncover impact, use [discovery](references/discovery.md).
-- Choose by the reader's need. Load just the relevant guide for each deliverable. A review can use different structures for achievements and feedback.
+- Choose by the reader's need. Load just the relevant guide for each deliverable. A review can use different structures for achievements, feedback, and goals.
 
 | Need | Guide |
 | --- | --- |
@@ -21,7 +21,10 @@ Identify the speaker, reader, and purpose. Follow the user's format, rubric, lan
 | Recognize someone or describe an effect without a request | [SBI](references/frameworks/sbi.md) |
 | Show competency in an appraisal, promotion case, or interview | [STAR](references/frameworks/star.md) |
 | Tell a story about a lesson or changed practice | [STAR-L](references/frameworks/star-l.md) |
+| Define a development goal | [SMART](references/frameworks/smart.md) |
 | Brief leadership or ask for a decision | [BLUF](references/frameworks/bluf.md) |
+| Coach someone through a choice | [GROW](references/frameworks/grow.md) |
+| Reflect on an event and decide what to try next | [What? So what? Now what?](references/frameworks/reflection.md) |
 
 ## Write and check
 
