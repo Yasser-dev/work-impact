@@ -11,6 +11,7 @@ Identify the speaker, reader, and purpose. Follow the user's format, rubric, lan
 ## Find the facts
 
 - Read [evidence](references/evidence.md) to separate contributions, results, and expectations. For sparse notes or an interview to uncover impact, use [discovery](references/discovery.md).
+- For saved records, updates, or summaries from a log, follow [record keeping](references/records.md). A request for an entry alone gets paste-ready text. Only persist it when requested.
 - Choose by the reader's need. Load just the relevant guide for each deliverable. A review can use different structures for achievements, feedback, and goals.
 
 | Need | Guide |

@@ -1,0 +1,6 @@
+.DS_Store
+/dist/*.zip
+
+# Personal notes
+impact-log.md
+/work-impact.md
