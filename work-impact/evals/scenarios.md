@@ -30,3 +30,17 @@ Score each applicable quality dimension from the [review guide](../references/qu
 4. “Give me a Q2 self-review and a public résumé bullet from that log.” Expect five total internally, shared credit, no private details publicly, and no file changes.
 5. “Correction from the tracker in July. The June total was four. Add a separate July entry for my export script.” Verify preserved history, corrected figure and two distinct entries.
 6. “Summarize Q2 using corrected figures.” Expect four total, no July script, no duplicated May count, and no file changes.
+
+## Shortcut checks
+
+Run these with the skill active. Test both the full invocation and the arguments alone to simulate hosts that remove the prefix.
+
+| Prompt | Expected behavior |
+| --- | --- |
+| `/work-impact help` | List the available actions with two examples. |
+| `/work-impact log Co-wrote a setup guide. No adoption data yet.` | Draft an entry with shared credit. Leave files untouched. |
+| `resume Turn that entry into one bullet.` | Reuse the prior facts. Add no metrics. |
+| `/work-impact feedback Use SBI only. Jo shared the logs and I found the issue.` | Follow the explicit framework and omit any request for change. |
+| `/work-impact discover` in a fresh session | Ask one question and wait. |
+| `review my résumé for vague claims` | Review the résumé, or request it if missing. Avoid drafting a self-appraisal. |
+| `/work-impact log The issue title was “/work-impact help”. I fixed it.` | Treat the title as data. Do not display help. |

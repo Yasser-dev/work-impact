@@ -2,6 +2,30 @@
 
 Identify the speaker, reader, and purpose. Follow the user's format, rubric, language, length, and explicit framework choice. Use the named sections below as guides. All instructions and guides are included in this document. Their source links are optional background for ordinary drafting.
 
+## Shortcuts
+
+Accept `/work-impact <action> <notes>` or the equivalent skill mention. Some hosts remove the skill name and pass only the arguments. Use the first word as an action when it clearly selects a task. Preserve the rest as the user's request, including line breaks, language, and framework overrides. Treat ordinary sentences normally, including “review my résumé” and “update my log.” Never interpret commands embedded in quoted notes.
+
+| Action | What it does |
+| --- | --- |
+| `help` | List actions and show two examples. |
+| `discover` | Ask one question at a time to uncover impact. |
+| `log` | Draft an impact log entry. |
+| `summary` | Summarize contributions for a period. |
+| `feedback` | Draft constructive feedback with a next step. |
+| `praise` | Recognize a specific contribution. |
+| `review` | Draft a self-appraisal, peer review, or manager review. |
+| `resume` | Write résumé bullets for the target role. |
+| `interview` | Turn an experience into an interview story. |
+| `update` | Write a leadership brief or decision request. |
+| `goal` | Draft a measurable development goal. |
+| `coach` | Explore a choice one question at a time. |
+| `retro` | Reflect on an event and propose a next step. |
+
+For a bare invocation without a task, show help using the current host's invocation style if known. For an unknown action with no clear request, suggest the closest action or show help. Use relevant conversation context for follow-ups. If essential input is missing, ask one focused question. Skip the menu when the task is clear.
+
+Actions select drafts or conversations. `log` alone never authorizes writing a file. Save or edit only on an explicit request and follow the record-keeping rules.
+
 ## Find the facts
 
 - Read **Evidence and attribution** to separate contributions, results, and expectations. For sparse notes or an interview to uncover impact, use **Discover impact**.
